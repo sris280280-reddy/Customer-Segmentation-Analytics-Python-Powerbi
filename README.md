@@ -101,6 +101,6 @@ The analysis demonstrates that while repeat purchasing is consistently high acro
 ## Author & Contact
 
 • Author: N Srinivas Reddy
-• GitHub: github.com
-• LinkedIn: linkedin.com
-• Email: your.email@example.com
+• GitHub: github.com/sris280280-reddy
+• LinkedIn: linkedin.com/in/n-srinivas-reddy-aa3822317 
+• Email: sris280280@gmail.com
